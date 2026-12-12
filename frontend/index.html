@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ResumeAI — LLM Powered AI Resume Analyser</title>
+
+  <!-- Modern SaaS Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ================= NAVIGATION BAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo" aria-label="ResumeAI Home">
+        <span class="logo-icon">
+          <i data-lucide="sparkles"></i>
+        </span>
+        <span class="logo-text">Resume<span>AI</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#how-it-works" class="nav-link">How It Works</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#upload-section" class="btn btn-primary btn-sm nav-cta">Get Started</a>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= 1. HERO SECTION ================= -->
+    <section class="hero" id="home">
+      <div class="hero-bg-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <i data-lucide="cpu"></i>
+            <span>Powered by Google Gemini LLM</span>
+          </div>
+          <h1 class="hero-title">
+            Your Resume. Smarter. Stronger. <span class="gradient-text">Career Ready.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Analyse your resume with AI and discover how well it matches your dream job.
+          </p>
+          <div class="hero-actions">
+            <a href="#upload-section" class="btn btn-primary btn-lg">
+              <i data-lucide="upload-cloud"></i>
+              <span>Analyse My Resume</span>
+            </a>
+            <a href="#features" class="btn btn-outline btn-lg">
+              <i data-lucide="compass"></i>
+              <span>Explore Features</span>
+            </a>
+          </div>
+          <div class="hero-trust">
+            <div class="trust-item">
+              <i data-lucide="shield-check"></i>
+              <span>Auto-deletes uploaded PDFs</span>
+            </div>
+            <div class="trust-item">
+              <i data-lucide="file-text"></i>
+              <span>PDF Report Export</span>
+            </div>
+            <div class="trust-item">
+              <i data-lucide="zap"></i>
+              <span>Instant AI Feedback</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CSS-based SaaS Resume Analysis Visual -->
+        <div class="hero-visual" aria-hidden="true">
+          <div class="preview-card main-preview">
+            <div class="preview-header">
+              <div class="window-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="preview-pill">AI Compatibility Preview</span>
+            </div>
+
+            <div class="preview-score-row">
+              <div class="mini-ring">
+                <svg viewBox="0 0 80 80">
+                  <defs>
+                    <linearGradient id="heroRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#7c3aed" />
+                      <stop offset="100%" stop-color="#2563eb" />
+                    </linearGradient>
+                  </defs>
+                  <circle class="mini-ring-bg" cx="40" cy="40" r="32"></circle>
+                  <circle class="mini-ring-fill" cx="40" cy="40" r="32"></circle>
+                </svg>
+                <div class="mini-ring-label">
+                  <strong>86</strong>
+                  <span>ATS Est.</span>
+                </div>
+              </div>
+              <div class="preview-metrics">
+                <div class="metric-bar-item">
+                  <div class="metric-bar-head">
+                    <span>Job Description Match</span>
+                    <strong>88%</strong>
+                  </div>
+                  <div class="metric-track"><div class="metric-fill w-88"></div></div>
+                </div>
+                <div class="metric-bar-item">
+                  <div class="metric-bar-head">
+                    <span>Keyword Coverage</span>
+                    <strong>82%</strong>
+                  </div>
+                  <div class="metric-track"><div class="metric-fill w-82"></div></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="preview-chips">
+              <span class="p-chip p-chip-green"><i data-lucide="check"></i> Python</span>
+              <span class="p-chip p-chip-green"><i data-lucide="check"></i> Flask REST API</span>
+              <span class="p-chip p-chip-purple"><i data-lucide="sparkles"></i> System Design</span>
+              <span class="p-chip p-chip-amber"><i data-lucide="plus"></i> Docker</span>
+            </div>
+
+            <div class="preview-tip">
+              <i data-lucide="lightbulb"></i>
+              <span>AI Tip: Quantify backend latency improvements by adding metrics to recent roles.</span>
+            </div>
+          </div>
+
+          <div class="floating-badge floating-top">
+            <i data-lucide="check-circle-2"></i>
+            <span>Skills Gap Detected</span>
+          </div>
+          <div class="floating-badge floating-bottom">
+            <i data-lucide="file-down"></i>
+            <span>PDF Report Ready</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FEATURES SECTION ================= -->
+    <section class="section section-light" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Features</span>
+          <h2>Everything You Need to Optimise Your Resume</h2>
+          <p>Intelligent screening tools built to help job seekers identify gaps, sharpen keywords, and improve interview readiness.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon icon-purple"><i data-lucide="gauge"></i></div>
+            <h3>Estimated ATS Score</h3>
+            <p>Receive a 0–100 estimated compatibility score with an animated indicator and clear guidance on formatting and alignment.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon icon-blue"><i data-lucide="target"></i></div>
+            <h3>Job Description Matching</h3>
+            <p>Compare your resume directly against a target job posting to measure experience relevance and keyword coverage.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon icon-indigo"><i data-lucide="layers"></i></div>
+            <h3>Skills Gap Analysis</h3>
+            <p>Separate technical and soft skills while pinpointing matching skills and missing competencies to highlight or learn.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon icon-violet"><i data-lucide="wand-2"></i></div>
+            <h3>AI Recommendations</h3>
+            <p>Get specific, actionable strengths, weaknesses, and resume rewrite suggestions tailored by Google Gemini.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon icon-emerald"><i data-lucide="lock"></i></div>
+            <h3>Privacy-First Processing</h3>
+            <p>Uploaded PDFs are validated, parsed in real time, and deleted from temporary storage immediately after analysis.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon icon-sky"><i data-lucide="file-down"></i></div>
+            <h3>Downloadable PDF Report</h3>
+            <p>Export a clean, structured PDF summary of your analysis results to review offline or track revisions over time.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HOW IT WORKS SECTION ================= -->
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">How It Works</span>
+          <h2>From PDF Upload to Actionable Insights in 3 Steps</h2>
+          <p>No complex setup or accounts required. Upload your resume, paste your target role, and let ResumeAI do the heavy lifting.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-number">01</div>
+            <div class="step-icon"><i data-lucide="file-up"></i></div>
+            <h3>Upload PDF Resume</h3>
+            <p>Drag and drop or browse for your text-based PDF resume (up to 5 MB). Our parser extracts clean text safely.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">02</div>
+            <div class="step-icon"><i data-lucide="clipboard-list"></i></div>
+            <h3>Paste Job Description</h3>
+            <p>Provide the target job description so the AI can evaluate required skills, experience, and missing keywords.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">03</div>
+            <div class="step-icon"><i data-lucide="bar-chart-3"></i></div>
+            <h3>Review Dashboard &amp; Export</h3>
+            <p>Inspect your estimated ATS score, skills breakdown, tailored tips, and download your report as a PDF.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2. RESUME UPLOAD SECTION ================= -->
+    <section class="section section-tinted" id="upload-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Resume Analyser</span>
+          <h2>Upload Your Resume &amp; Target Job Description</h2>
+          <p>Accepted format: PDF only (max 5 MB). Your uploaded file is deleted right after analysis.</p>
+        </div>
+
+        <div class="upload-card">
+          <!-- Optional server configuration warning (shown only if API key missing) -->
+          <div class="alert alert-warning hidden" id="apiKeyAlert" role="alert">
+            <i data-lucide="alert-triangle"></i>
+            <div>
+              <strong>Gemini API Key Not Configured:</strong>
+              <span>Add your <code>GEMINI_API_KEY</code> in the project <code>.env</code> file and restart Flask before running an analysis.</span>
+            </div>
+          </div>
+
+          <!-- Error banner -->
+          <div class="alert alert-error hidden" id="errorBanner" role="alert">
+            <i data-lucide="alert-circle"></i>
+            <span id="errorMessage">Something went wrong.</span>
+          </div>
+
+          <form id="analyseForm" novalidate>
+            <div class="upload-layout">
+              <!-- Left column: Drag and drop PDF upload -->
+              <div class="upload-column">
+                <label class="field-label" for="resumeInput">
+                  <i data-lucide="file-text"></i>
+                  <span>1. Upload Resume (PDF only)</span>
+                </label>
+
+                <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Drop PDF resume here or click to browse">
+                  <input type="file" id="resumeInput" name="resume" accept=".pdf,application/pdf" hidden />
+                  <div class="dropzone-icon">
+                    <i data-lucide="upload-cloud"></i>
+                  </div>
+                  <h3>Drag &amp; drop your PDF resume here</h3>
+                  <p>or click below to select a file from your computer</p>
+                  <button type="button" class="btn btn-secondary" id="browseBtn">
+                    <i data-lucide="folder-open"></i>
+                    <span>Browse Files</span>
+                  </button>
+                  <span class="dropzone-hint">PDF files only &bull; Max size 5 MB</span>
+                </div>
+
+                <!-- File preview card shown once a valid PDF is chosen -->
+                <div class="file-preview hidden" id="filePreview">
+                  <div class="file-info">
+                    <div class="file-badge">
+                      <i data-lucide="file-check-2"></i>
+                    </div>
+                    <div class="file-meta">
+                      <strong id="fileName">resume.pdf</strong>
+                      <span id="fileSize">0 KB</span>
+                    </div>
+                  </div>
+                  <button type="button" class="btn-remove" id="removeFileBtn" title="Remove uploaded file">
+                    <i data-lucide="trash-2"></i>
+                    <span>Remove</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Right column: Job description textarea -->
+              <div class="jd-column">
+                <div class="jd-label-row">
+                  <label class="field-label" for="jobDescription">
+                    <i data-lucide="briefcase"></i>
+                    <span>2. Target Job Description</span>
+                  </label>
+                  <button type="button" class="btn-link" id="sampleJdBtn">
+                    <i data-lucide="sparkles"></i>
+                    <span>Insert Sample JD</span>
+                  </button>
+                </div>
+
+                <textarea
+                  id="jobDescription"
+                  name="job_description"
+                  rows="10"
+                  placeholder="Paste the full job description here (responsibilities, required technical skills, qualifications, and tools)..."
+                  required
+                ></textarea>
+
+                <div class="jd-footer">
+                  <span id="jdCharCount">0 characters</span>
+                  <span>Tip: More detail yields better keyword matching</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="submit-row">
+              <button type="submit" class="btn btn-primary btn-lg" id="analyseBtn">
+                <i data-lucide="sparkles"></i>
+                <span>Analyse Resume</span>
+              </button>
+            </div>
+          </form>
+
+          <!-- Loading animation panel -->
+          <div class="loading-panel hidden" id="loadingPanel" aria-live="polite">
+            <div class="spinner-ring"></div>
+            <h3>Analysing Your Resume with Gemini AI...</h3>
+            <p id="loadingStepText">Extracting resume text and checking formatting...</p>
+            <div class="loading-steps">
+              <span class="l-step active" id="lStep1">1. PDF Text Extraction</span>
+              <span class="l-step" id="lStep2">2. Skills &amp; Keyword Matching</span>
+              <span class="l-step" id="lStep3">3. Generating AI Recommendations</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. AI ANALYSIS DASHBOARD ================= -->
+    <section class="section dashboard-section hidden" id="dashboard-section" aria-live="polite">
+      <div class="container">
+        <div class="dashboard-topbar">
+          <div>
+            <span class="section-tag">AI Analysis Dashboard</span>
+            <h2>Resume Evaluation Results</h2>
+            <p class="analysed-file-label">Analysed file: <strong id="dashFileName">resume.pdf</strong></p>
+          </div>
+          <div class="dashboard-actions">
+            <button type="button" class="btn btn-primary" id="downloadPdfBtn">
+              <i data-lucide="download"></i>
+              <span>Download PDF Report</span>
+            </button>
+            <button type="button" class="btn btn-secondary" id="analyseAnotherBtn">
+              <i data-lucide="rotate-ccw"></i>
+              <span>Analyse Another Resume</span>
+            </button>
+            <button type="button" class="btn btn-outline-danger" id="clearResultsBtn">
+              <i data-lucide="x-circle"></i>
+              <span>Clear Results</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Required AI Score Disclaimer -->
+        <div class="disclaimer-banner">
+          <i data-lucide="info"></i>
+          <p>
+            <strong>Estimated Compatibility Disclaimer:</strong> The ATS Score and Job Match Percentage shown below are
+            AI-generated estimates based on text and keyword alignment. They are provided for resume improvement guidance
+            only and do not represent an actual employer's ATS decision.
+          </p>
+        </div>
+
+        <!-- Top Grid: A. ATS Score + B. Personal Info + D. Summary -->
+        <div class="dash-top-grid">
+          <!-- A. ATS SCORE -->
+          <article class="dash-card ats-card">
+            <div class="card-header">
+              <i data-lucide="gauge"></i>
+              <h3>Estimated ATS Score</h3>
+            </div>
+            <div class="ats-visual">
+              <div class="circular-progress">
+                <svg viewBox="0 0 140 140">
+                  <defs>
+                    <linearGradient id="atsGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#7c3aed" />
+                      <stop offset="100%" stop-color="#2563eb" />
+                    </linearGradient>
+                  </defs>
+                  <circle class="progress-bg" cx="70" cy="70" r="58"></circle>
+                  <circle class="progress-bar" id="atsCircleBar" cx="70" cy="70" r="58"></circle>
+                </svg>
+                <div class="progress-value">
+                  <span id="atsScoreValue">0</span>
+                  <small>/ 100</small>
+                </div>
+              </div>
+              <span class="score-badge" id="atsScoreBadge">Evaluating...</span>
+            </div>
+            <p class="ats-eval-text" id="atsEvaluation"></p>
+          </article>
+
+          <!-- B. PERSONAL INFO & D. RESUME SUMMARY -->
+          <div class="dash-right-stack">
+            <article class="dash-card">
+              <div class="card-header">
+                <i data-lucide="user-check"></i>
+                <h3>Personal Information</h3>
+              </div>
+              <div class="info-grid">
+                <div class="info-item">
+                  <span class="info-label"><i data-lucide="user"></i> Candidate Name</span>
+                  <strong id="candidateName">Not provided</strong>
+                </div>
+                <div class="info-item">
+                  <span class="info-label"><i data-lucide="mail"></i> Email</span>
+                  <strong id="candidateEmail">Not provided</strong>
+                </div>
+                <div class="info-item">
+                  <span class="info-label"><i data-lucide="phone"></i> Phone Number</span>
+                  <strong id="candidatePhone">Not provided</strong>
+                </div>
+              </div>
+            </article>
+
+            <article class="dash-card">
+              <div class="card-header">
+                <i data-lucide="file-text"></i>
+                <h3>AI Resume Summary</h3>
+              </div>
+              <p class="summary-text" id="resumeSummary"></p>
+            </article>
+          </div>
+        </div>
+
+        <!-- E. JOB MATCHING -->
+        <article class="dash-card dash-full-card">
+          <div class="card-header">
+            <i data-lucide="target"></i>
+            <h3>Job Description Matching</h3>
+          </div>
+          <div class="job-match-top">
+            <div class="match-meter-box">
+              <div class="match-meter-header">
+                <span>Estimated Job Match</span>
+                <strong id="jobMatchPercent">0%</strong>
+              </div>
+              <div class="match-progress-track">
+                <div class="match-progress-fill" id="jobMatchBar"></div>
+              </div>
+            </div>
+            <div class="relevant-exp-box">
+              <h4>Relevant Experience</h4>
+              <p id="relevantExperience"></p>
+            </div>
+          </div>
+
+          <div class="keywords-grid">
+            <div class="sub-box sub-box-success">
+              <h4><i data-lucide="check-circle-2"></i> Matching Keywords</h4>
+              <div class="chips-wrap" id="matchingKeywords"></div>
+            </div>
+            <div class="sub-box sub-box-warning">
+              <h4><i data-lucide="alert-circle"></i> Missing Keywords</h4>
+              <div class="chips-wrap" id="missingKeywords"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- C. SKILLS ANALYSIS -->
+        <article class="dash-card dash-full-card">
+          <div class="card-header">
+            <i data-lucide="layers"></i>
+            <h3>Skills Analysis</h3>
+          </div>
+          <div class="skills-grid">
+            <div class="sub-box">
+              <h4><i data-lucide="code-2"></i> Technical Skills</h4>
+              <div class="chips-wrap" id="technicalSkills"></div>
+            </div>
+            <div class="sub-box">
+              <h4><i data-lucide="users"></i> Soft Skills</h4>
+              <div class="chips-wrap" id="softSkills"></div>
+            </div>
+            <div class="sub-box sub-box-success">
+              <h4><i data-lucide="check-square"></i> Matching Skills</h4>
+              <div class="chips-wrap" id="matchingSkills"></div>
+            </div>
+            <div class="sub-box sub-box-warning">
+              <h4><i data-lucide="plus-circle"></i> Missing Skills</h4>
+              <div class="chips-wrap" id="missingSkills"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- F. STRENGTHS, G. WEAKNESSES & H. AI RECOMMENDATIONS -->
+        <div class="feedback-grid">
+          <article class="dash-card">
+            <div class="card-header">
+              <i data-lucide="thumbs-up"></i>
+              <h3>Strengths</h3>
+            </div>
+            <ul class="feedback-list list-strengths" id="strengthsList"></ul>
+          </article>
+
+          <article class="dash-card">
+            <div class="card-header">
+              <i data-lucide="alert-triangle"></i>
+              <h3>Weaknesses</h3>
+            </div>
+            <ul class="feedback-list list-weaknesses" id="weaknessesList"></ul>
+          </article>
+
+          <article class="dash-card recommendations-card">
+            <div class="card-header">
+              <i data-lucide="lightbulb"></i>
+              <h3>AI Recommendations</h3>
+            </div>
+            <ol class="recommendations-list" id="recommendationsList"></ol>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-card">
+          <div class="about-content">
+            <span class="section-tag">About ResumeAI</span>
+            <h2>Built for Transparent, Privacy-Conscious Career Preparation</h2>
+            <p>
+              ResumeAI combines Python Flask, PyPDF2 text extraction, and Google Gemini's structured reasoning
+              to give candidates clear, honest feedback before applying. Instead of black-box scoring, you get
+              a breakdown of extracted skills, missing keywords, and practical wording improvements.
+            </p>
+            <div class="about-points">
+              <div><i data-lucide="check"></i> <span>Never invents candidate information missing from your PDF</span></div>
+              <div><i data-lucide="check"></i> <span>Keeps API keys strictly on the backend server</span></div>
+              <div><i data-lucide="check"></i> <span>Deletes temporary uploaded PDFs immediately after processing</span></div>
+            </div>
+          </div>
+          <div class="about-cta-box">
+            <h3>Ready to test your resume?</h3>
+            <p>Upload your PDF and compare it against your target role in seconds.</p>
+            <a href="#upload-section" class="btn btn-primary btn-lg">
+              <i data-lucide="arrow-up-circle"></i>
+              <span>Go to Upload Tool</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-text">Resume<span>AI</span></span>
+        <p>LLM-Powered AI Resume Screening &amp; Career Readiness Assistant.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#upload-section">Analyse Resume</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
